@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardioCare AI - Assessment</title>
+
+    <style>
+        body {
+            background: #0b1120;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .box {
+            max-width: 600px;
+            margin: 50px auto;
+            background: #17243a;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        h1 { color: #ff5364; }
+
+        p {
+            padding: 10px;
+            background: #22334d;
+            border-radius: 6px;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            color: white;
+            background: #ff5364;
+            padding: 12px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>❤️ Assessment Summary</h1>
+
+    <p>Age: {{ age }}</p>
+    <p>Dataset category: {{ sex }}</p>
+    <p>Blood Pressure: {{ bp }} mmHg</p>
+    <p>Cholesterol: {{ cholesterol }} mg/dL</p>
+    <p>Heart Rate: {{ heart_rate }} bpm</p>
+    <p>Physical Activity: {{ activity }}</p>
+
+    <h3>Information received successfully!</h3>
+
+    <p>
+        This is an educational data summary.
+        No medical risk score or diagnosis has been calculated.
+    </p>
+
+    <a href="/dashboard">Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardioCare AI</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #111c30;
+        }
+
+        header h2 {
+            color: #ff5364;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .heart {
+            font-size: 75px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #ff5364;
+        }
+
+        .hero p {
+            color: #b5c0d2;
+            max-width: 600px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #ff5364;
+            color: white;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #e63b50;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #8995a9;
+        }
+
+        @media(max-width: 600px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin-left: 8px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>❤️ CardioCare AI</h2>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <div class="heart">❤️</div>
+
+        <h1>Welcome to <span>CardioCare AI</span></h1>
+
+        <p>
+            Your heart health matters.
+            Explore our AI-powered educational platform
+            to understand cardiovascular health and
+            learn about important heart-health risk factors.
+        </p>
+
+        <a href="/dashboard" class="btn">
+            Get Started
+        </a>
+
+    </section>
+
+    <footer>
+        © 2026 CardioCare AI | Educational Prototype
+    </footer>
+
+</body>
+</html>

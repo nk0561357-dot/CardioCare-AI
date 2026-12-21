@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardioCare AI - Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: white;
+        }
+
+        header {
+            background: #111c30;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #ff5364;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .welcome {
+            margin-bottom: 30px;
+        }
+
+        .welcome h1 {
+            margin-bottom: 12px;
+        }
+
+        .welcome p {
+            color: #aab7ca;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 35px;
+        }
+
+        .card {
+            background: #17243a;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #263650;
+        }
+
+        .card h3 {
+            color: #ff6676;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #c1ccdc;
+            line-height: 1.6;
+        }
+
+        .assessment {
+            background: #17243a;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #263650;
+        }
+
+        .assessment h2 {
+            margin-bottom: 12px;
+        }
+
+        .assessment p {
+            color: #aab7ca;
+            margin-bottom: 22px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 13px;
+            background: #0b1120;
+            color: white;
+            border: 1px solid #35445c;
+            border-radius: 7px;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 14px 25px;
+            background: #ff5364;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #e63b50;
+        }
+
+        .notice {
+            color: #aab7ca;
+            font-size: 13px;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #8995a9;
+        }
+
+        @media(max-width: 700px) {
+            .cards, .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>❤️ CardioCare AI</h2>
+    <a href="/">Home</a>
+</header>
+
+<div class="container">
+
+    <section class="welcome">
+        <h1>Welcome to Your Dashboard</h1>
+        <p>
+            Explore cardiovascular health information
+            and learn about important heart-health factors.
+        </p>
+    </section>
+
+    <section class="cards">
+
+        <div class="card">
+            <h3>❤️ Heart Health</h3>
+            <p>
+                Learn about cardiovascular health
+                and healthy lifestyle habits.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📊 Risk Factors</h3>
+            <p>
+                Understand factors such as blood pressure,
+                cholesterol and physical activity.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 AI Technology</h3>
+            <p>
+                Explore how machine learning can
+                support educational health research.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="assessment">
+
+        <h2>Heart Health Assessment</h2>
+
+        <p>
+            Enter sample information to explore the
+            educational assessment interface.
+        </p>
+
+        <form action="/assessment" method="POST">
+
+            <div class="form-grid">
+
+                <div>
+                    <label>Age</label>
+                    <input type="number" name="age" placeholder="Enter age"
+min="1" max="120" required>
+                </div>
+
+                <div>
+                    <label>Biological sex (dataset category)</label>
+                    <select name="sex" required>
+                        <option value="">Select</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Resting blood pressure (mmHg)</label>
+                   <input type="number" name="bp" placeholder="Example: 120"
+                     min="40" max="300" required>
+                </div>
+
+                <div>
+                    <label>Total cholesterol (mg/dL)</label>
+                   <input type="number" name="cholesterol" placeholder="Enter value"
+min="50" max="700" required>
+                </div>
+
+                <div>
+                    <label>Resting heart rate (bpm)</label>
+                   <input type="number" name="heart_rate" placeholder="Enter value"
+min="20" max="250" required>
+                </div>
+
+                <div>
+                    <label>Physical activity</label>
+                    <select name="activity" required>
+    <option value="">Select activity</option>
+    <option value="Low">Low</option>
+    <option value="Moderate">Moderate</option>
+    <option value="High">High</option>
+</select>
+                </div>
+
+            </div>
+
+           <button type="submit" class="submit-btn">
+    Submit Assessment
+</button>
+
+        </form>
+
+        <div class="notice">
+            Educational prototype only. This form does not
+            calculate medical risk or provide a diagnosis.
+            Do not enter real patient information.
+        </div>
+
+    </section>
+
+</div>
+
+<footer>
+    © 2026 CardioCare AI | Educational Project
+</footer>
+
+</body>
+</html>
